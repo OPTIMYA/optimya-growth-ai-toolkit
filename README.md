@@ -16,4 +16,4 @@ node --test
 The output file must be new. Input fields: `campaign`, `visits`, `conversions`, `spendMinor`, `currency`.
 Visits, conversions and spendMinor are nonnegative safe integers. Spend and CPA use the entered currency's minor units. Zero visits or zero conversions produce an unavailable rate or CPA, respectively.
 
-`src/cli.js` handles files and errors. `src/core.js` validates input and generates the result. Examples are synthetic. Licensing is pending an owner decision before public distribution.
+`src/cli.js` handles files and errors. `src/core.js` validates input and generates the result. Examples are synthetic. Licensed under [MIT](LICENSE).
