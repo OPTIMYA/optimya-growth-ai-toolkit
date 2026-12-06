@@ -1,0 +1,16 @@
+[
+  {
+    "campaign": "Synthetic search",
+    "visits": 100,
+    "conversions": 5,
+    "spendMinor": 12500,
+    "currency": "USD"
+  },
+  {
+    "campaign": "Synthetic email",
+    "visits": 20,
+    "conversions": 0,
+    "spendMinor": 0,
+    "currency": "USD"
+  }
+]
